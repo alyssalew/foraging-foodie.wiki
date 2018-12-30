@@ -1,0 +1,1 @@
+# ![Foraging Foodie logo bird](https://user-images.githubusercontent.com/4656934/50549227-1e5d0980-0c0e-11e9-99b0-6310ee041ae3.png) Welcome to the foraging-foodie wiki!
